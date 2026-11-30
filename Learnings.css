@@ -1,7 +1,8 @@
 .background{
-    background-color: #E5FFDA;
-    height:100vh;
-    width:100vw;
+    background-color: #daf5ce;
+    margin: 0px;
+    padding: 0px;
+
 }
 .list{
     list-style-type: none;
@@ -10,30 +11,98 @@
     justify-content: center;
     align-items: center;
     gap : 20px;
+    padding-right:10px;
 }
 
 .image{
     height:40px;
     width:40px;
-    padding:10px;
+
 }
 .logo{
     display:flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    gap:10px;
 }
 .header{
-    height:60px;
+    height:80px;
     background-color:#174D32;
     display :flex;
     justify-content: space-between;
     align-items:center;
-    padding:20px;
     color:white;
+    padding-right:20px;
+    padding-left:20px;
+
 }
 .page{
     background-color:#78B943;
     border-radius: 20px;
     padding:7px;
+}
+.hero{
+    background-image: url("https://www.innovationnewsnetwork.com/wp-content/uploads/2020/07/3-%C2%A9-iStock-ipopba.jpg");
+    height:400px;
+    width:100%;
+    background-size: cover;
+    margin: 0px;
+    color:rgb(11, 29, 10);
+}
+
+.hero_text{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    justify-content: flex-end;
+
+    padding-top:150px;
+    padding-right:20px;
+    font-weight:bold;
+}
+
+.types_crops{
+    color:#174D32;
+    font-style:italic;
+    text-align:center;
+}
+.card{
+    height:370px;
+    width:300px;
+    background-color:#ddfae0;
+    border-radius: 20px;
+    margin-left:30px;
+    text-align:center;
+    color:#174D32;
+    padding:0px;
+    box-shadow: 0px 0px 10px 2px #174D32;
+
+  
+}
+.crop{
+    height:220px;
+    width:300px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.learn{
+    background-color:#174D32;
+    color:white;
+    text-align:center;
+    border-radius: 20px;
+    padding:10px;
+    width:100px;
+    padding-left:20px;
+    margin-left:80px;
+}
+.flexbox{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:30px;
+    margin-top:30px;
+    
 }
