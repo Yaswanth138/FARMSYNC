@@ -1,0 +1,54 @@
+footer {
+    background-color: #e5ffd2;
+    padding: 20px;
+}
+
+.footer-card {
+    background-color: #2e7d32;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+.footer-about,
+.footer-services,
+.footer-contact {
+    padding: 10px;
+}
+
+.footer-card h2 {
+    color: white;
+    font-size: 23px;
+}
+
+.footer-card h3 {
+    color: lightgreen;
+    font-size: 20px;
+}
+
+.footer-card p {
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.copyright {
+    text-align: center;
+    background-color: #1b5e20;
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 600px) {
+
+    .footer-card {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+}
