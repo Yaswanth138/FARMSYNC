@@ -1,0 +1,125 @@
+/* Basic Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7f5;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 8px 0 0;
+  font-size: 15px;
+}
+
+/* Main Container */
+.container {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+/* Smart Farming Tips Box */
+.tips-box {
+  background-color: #e8f5e9;
+  border-left: 5px solid #2e7d32;
+  padding: 15px 20px;
+  border-radius: 6px;
+  margin-bottom: 25px;
+}
+
+.tips-box h2 {
+  margin-top: 0;
+  color: #1b5e20;
+  font-size: 20px;
+}
+
+/* Color Legend */
+.legend {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.legend span {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: middle;
+  border-radius: 3px;
+}
+
+/* Status Colors */
+.sow { background-color: #4caf50; color: white; }     /* Green */
+.care { background-color: #2196f3; color: white; }    /* Blue */
+.harvest { background-color: #ff9800; color: white; } /* Orange */
+.rest { background-color: #e0e0e0; color: #555; }     /* Gray */
+
+/* Crop Card */
+.crop-card {
+  background: white;
+  padding: 18px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.crop-card h3 {
+  margin: 0 0 5px;
+  color: #2e7d32;
+}
+
+.season {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+
+.calendar-bar {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 3px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.month {
+  padding: 8px 0;
+  border-radius: 4px;
+}
+
+.tip {
+  margin-top: 12px;
+  font-size: 14px;
+  background: #fafafa;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #2e7d32;
+  color: white;
+  margin-top: 30px;
+  font-size: 14px;
+}
