@@ -1,188 +1,266 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>📅 Crop Calendar</title>
-  <link rel="stylesheet" href="index.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A practical seasonal crop calendar with monthly growing guidance and smart farming tips." />
+    <title>Seasonal Crop Calendar | FarmSync</title>
+    <link rel="stylesheet" href="index.css" />
 </head>
+
 <body>
-
-  <!-- Header -->
-  <header>
-    <h1>  CROP CALENDER</h1>
-    <p>Right Crop at the Right Time for Sustainable Agriculture</p>
-  </header>
-
-  <div class="container">
-        <section id="calendar" class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>🗓️ 12-Month Seasonal Crop Calendar</h2>
-          <p>Read the color bar for each crop to know when to sow, water, and harvest.</p>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="brand" href="home.html" aria-label="FarmSync home">
+                <span class="brand-mark" aria-hidden="true">F</span>
+                <span>Farm<span class="brand-accent">Sync</span></span>
+            </a>
+            <a class="nav-link" href="home.html">← Back to home</a>
+        </nav>
+        <div class="hero">
+            <p class="calender">A SEASON TO SEASON GUIDE CALENDER </p>
+            <h1>GROW WITH THE SEASONS.</h1>
+            <p class="hero-copy">A clear, practical calendar to help you plan the year ahead, care for your crops, and make every season count.</p>
+            <a class="hero-link" href="#calendar">Explore the calendar <span aria-hidden="true">↓</span></a>
+            <span class="hero-sun"</span>
         </div>
+    </header>
+     <img src="https://managramasethu.in/cdn/shop/articles/kharif-crop-nutrition-calendar_25f8e5e9-2674-4242-b640-9f3411d7dc3a.png" width="1000px">
 
-        <!-- Color Legend -->
-        <div class="legend" role="note" aria-label="Calendar Color Legend">
-          <div class="legend-item">
-            <span class="dot sow"></span> <strong>Sowing (Plant Seeds)</strong>
-          </div>
-          <div class="legend-item">
-            <span class="dot care"></span> <strong>Watering & Crop Care</strong>
-          </div>
-          <div class="legend-item">
-            <span class="dot harvest"></span> <strong>Harvesting (Cut Crop)</strong>
-          </div>
-          <div class="legend-item">
-            <span class="dot rest"></span> <strong>Soil Rest / Prep</strong>
-          </div>
-        </div>
+    <main>
+        <section class="calendar-section page-width" id="calendar" aria-labelledby="calendar-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow eyebrow-dark">Plan your growing year</p>
+                    <h2 id="calendar-title">THE 12-MONTH CROP CALENDER</h2>
+                </div>
+                <p>EVERY  CROP HAS ITS  OWN RHYTHM. FOLLOW THE COLOR BAR TO SEE WHEN TO SOW, CARE FOR, AND HARVEST.</p>
+            </div>
 
-    <!-- Smart Farming Tips -->
-    <div class="tips-box">
-      <h2>💡 Daily Smart Farming Practices</h2>
-      <ul>
-        <li><strong>Drip Irrigation:</strong> Saves up to 40% water by watering directly at the roots.</li>
-        <li><strong>Soil Testing:</strong> Check soil nutrients before sowing to avoid excess fertilizer.</li>
-        <li><strong>Crop Rotation:</strong> Alternate legumes and cereals to keep soil naturally fertile.</li>
-      </ul>
-    </div>
+            <div class="legend" aria-label="Calendar key">
+                <div class="legend-item"><span class="dot sow" aria-hidden="true"></span><span>Sowing</span></div>
+                <div class="legend-item"><span class="dot care" aria-hidden="true"></span><span>Watering  crop care</span></div>
+                <div class="legend-item"><span class="dot harvest" aria-hidden="true"></span><span>Harvesting</span></div>
+                <div class="legend-item"><span class="dot rest" aria-hidden="true"></span><span>Soil rest preparation</span></div>
+            </div>
 
-    <!-- Legend -->
-    <div class="legend">
-      <div><span class="sow"></span>Sowing</div>
-      <div><span class="care"></span>Watering & Care</div>
-      <div><span class="harvest"></span>Harvesting</div>
-      <div><span class="rest"></span>Soil Prep / Rest</div>
-    </div>
+            <div class="crop-list">
+                <article class="crop-card">
+                    <div class="crop-heading">
+                        <span class="crop-icon" aria-hidden="true">🌾</span>
+                        <div>
+                            <h3>Rice <span>(Paddy)</span></h3>
+                            <p class="season">Kharif (Monsoon) <span>·</span> 120–140 days</p>
+                        </div>
+                    </div>
+                    <div class="calendar-scroll">
+                        <div class="calendar-bar" aria-label="Rice crop calendar">
+                            <div class="month rest">Jan</div>
+                            <div class="month rest">Feb</div>
+                            <div class="month rest">Mar</div>
+                            <div class="month rest">Apr</div>
+                            <div class="month rest">May</div>
+                            <div class="month sow">Jun</div>
+                            <div class="month sow">Jul</div>
+                            <div class="month care">Aug</div>
+                            <div class="month care">Sep</div>
+                            <div class="month harvest">Oct</div>
+                            <div class="month harvest">Nov</div>
+                            <div class="month rest">Dec</div>
+                        </div>
+                    </div>
+                    <p class="tip"><strong>Field note</strong> Try Alternate Wetting and Drying (AWD) instead of continuous flooding to save water.</p>
+                </article>
 
-    <!-- Crop 1: Rice -->
-    <div class="crop-card">
-      <h3>🌾 Rice (Paddy)</h3>
-      <div class="season">Season: Kharif (Monsoon) | Duration: 120–140 Days</div>
-      <div class="calendar-bar">
-        <div class="month rest">Jan</div>
-        <div class="month rest">Feb</div>
-        <div class="month rest">Mar</div>
-        <div class="month rest">Apr</div>
-        <div class="month rest">May</div>
-        <div class="month sow">Jun</div>
-        <div class="month sow">Jul</div>
-        <div class="month care">Aug</div>
-        <div class="month care">Sep</div>
-        <div class="month harvest">Oct</div>
-        <div class="month harvest">Nov</div>
-        <div class="month rest">Dec</div>
-      </div>
-      <p class="tip"><strong>Smart Tip:</strong> Use Alternate Wetting and Drying (AWD) instead of continuous flooding to save water.</p>
-    </div>
+                <article class="crop-card">
+                    <div class="crop-heading">
+                        <span class="crop-icon" aria-hidden="true">🌾</span>
+                        <div>
+                            <h3>Wheat</h3>
+                            <p class="season">Rabi (Winter) <span>·</span> 110–130 days</p>
+                        </div>
+                    </div>
+                    <div class="calendar-scroll">
+                        <div class="calendar-bar" aria-label="Wheat crop calendar">
+                            <div class="month care">Jan</div>
+                            <div class="month care">Feb</div>
+                            <div class="month harvest">Mar</div>
+                            <div class="month harvest">Apr</div>
+                            <div class="month rest">May</div>
+                            <div class="month rest">Jun</div>
+                            <div class="month rest">Jul</div>
+                            <div class="month rest">Aug</div>
+                            <div class="month rest">Sep</div>
+                            <div class="month rest">Oct</div>
+                            <div class="month sow">Nov</div>
+                            <div class="month sow">Dec</div>
+                        </div>
+                    </div>
+                    <p class="tip"><strong>Field note</strong> Irrigate 21 days after sowing, at the root initiation stage, to support grain yield.</p>
+                </article>
 
-    <!-- Crop 2: Wheat -->
-    <div class="crop-card">
-      <h3>🌾 Wheat</h3>
-      <div class="season">Season: Rabi (Winter) | Duration: 110–130 Days</div>
-      <div class="calendar-bar">
-        <div class="month care">Jan</div>
-        <div class="month care">Feb</div>
-        <div class="month harvest">Mar</div>
-        <div class="month harvest">Apr</div>
-        <div class="month rest">May</div>
-        <div class="month rest">Jun</div>
-        <div class="month rest">Jul</div>
-        <div class="month rest">Aug</div>
-        <div class="month rest">Sep</div>
-        <div class="month rest">Oct</div>
-        <div class="month sow">Nov</div>
-        <div class="month sow">Dec</div>
-      </div>
-      <p class="tip"><strong>Smart Tip:</strong> Irrigate 21 days after sowing (root initiation stage) for maximum grain yield.</p>
-    </div>
+                <article class="crop-card">
+                    <div class="crop-heading">
+                        <span class="crop-icon" aria-hidden="true">🌽</span>
+                        <div>
+                            <h3>Maize <span>(Corn)</span></h3>
+                            <p class="season">Kharif (Monsoon) <span>·</span> 90–110 days</p>
+                        </div>
+                    </div>
+                    <div class="calendar-scroll">
+                        <div class="calendar-bar" aria-label="Maize crop calendar">
+                            <div class="month rest">Jan</div>
+                            <div class="month rest">Feb</div>
+                            <div class="month rest">Mar</div>
+                            <div class="month rest">Apr</div>
+                            <div class="month rest">May</div>
+                            <div class="month sow">Jun</div>
+                            <div class="month sow">Jul</div>
+                            <div class="month care">Aug</div>
+                            <div class="month harvest">Sep</div>
+                            <div class="month harvest">Oct</div>
+                            <div class="month rest">Nov</div>
+                            <div class="month rest">Dec</div>
+                        </div>
+                    </div>
+                    <p class="tip"><strong>Field note</strong> Plant on raised beds to help prevent waterlogging during heavy monsoon rains.</p>
+                </article>
 
-    <!-- Crop 3: Maize -->
-    <div class="crop-card">
-      <h3>🌽 Maize (Corn)</h3>
-      <div class="season">Season: Kharif (Monsoon) | Duration: 90–110 Days</div>
-      <div class="calendar-bar">
-        <div class="month rest">Jan</div>
-        <div class="month rest">Feb</div>
-        <div class="month rest">Mar</div>
-        <div class="month rest">Apr</div>
-        <div class="month rest">May</div>
-        <div class="month sow">Jun</div>
-        <div class="month sow">Jul</div>
-        <div class="month care">Aug</div>
-        <div class="month harvest">Sep</div>
-        <div class="month harvest">Oct</div>
-        <div class="month rest">Nov</div>
-        <div class="month rest">Dec</div>
-      </div>
-      <p class="tip"><strong>Smart Tip:</strong> Plant on raised beds to prevent waterlogging during heavy monsoon rains.</p>
-    </div>
-    <div class="crop-card">
-      <h4>🍅 Tomato</h4>
-      <div class="season">Season: Kharif and Rabi(Monsoon) | Duration: 90– 100 Days</div>
-      <div class="calendar-bar">
-        <div class="month rest">Jan</div>
-        <div class="month rest">Feb</div>
-        <div class="month rest">Mar</div>
-        <div class="month rest">Apr</div>
-        <div class="month rest">May</div>
-        <div class="month rest">Jun</div>
-        <div class="month rest">Jul</div>
-        <div class="month care">Aug</div>
-        <div class="month harvest">Sep</div>
-        <div class="month harvest">Oct</div>
-        <div class="month rest">Nov</div>
-        <div class="month rest">Dec</div>
-      </div>
-      <p class="tip"><strong>Smart Tip:</strong> Plant on raised beds to prevent waterlogging during heavy monsoon rains.</p>
-    </div>
-    <h4>🎋Sugarcane</h4>
-      <div class="season">Season: Eksali (Monsoon) | Duration: 100–120 Days</div>
-      <div class="calendar-bar">
-        <div class="month rest">Jan</div>
-        <div class="month rest">Feb</div>
-        <div class="month sow">Mar</div>
-        <div class="month sow">Apr</div>
-        <div class="month sow">May</div>
-        <div class="month rest">Jun</div>
-        <div class="month rest">Jul</div>
-        <div class="month rest">Aug</div>
-        <div class="month rest">Sep</div>
-        <div class="month rest">Oct</div>
-        <div class="month rest">Nov</div>
-        <div class="month rest">Dec</div>
-      </div>
-      <p class="tip"><strong>Smart Tip:</strong> Plant on raised beds to prevent waterlogging during heavy monsoon rains.</p>
-    </div>
-      
-      
+                <article class="crop-card">
+                    <div class="crop-heading">
+                        <span class="crop-icon" aria-hidden="true">🍅</span>
+                        <div>
+                            <h3>Tomato</h3>
+                            <p class="season">Kharif ands Rabi <span>·</span> 90–100 days</p>
+                        </div>
+                    </div>
+                    <div class="calendar-scroll">
+                        <div class="calendar-bar" aria-label="Tomato crop calendar">
+                            <div class="month rest">Jan</div>
+                            <div class="month rest">Feb</div>
+                            <div class="month rest">Mar</div>
+                            <div class="month rest">Apr</div>
+                            <div class="month rest">May</div>
+                            <div class="month rest">Jun</div>
+                            <div class="month rest">Jul</div>
+                            <div class="month care">Aug</div>
+                            <div class="month harvest">Sep</div>
+                            <div class="month harvest">Oct</div>
+                            <div class="month rest">Nov</div>
+                            <div class="month rest">Dec</div>
+                        </div>
+                    </div>
+                    <p class="tip"><strong>Field note</strong> Raised beds can help keep tomato roots clear of excess water during rainy periods.</p>
+                </article>
 
-  </div>
-   <h2>📋 QUICK CROP INFORMATION</h2>
-    <table> <tr> 
-        <th>Crop</th>
-         <th>Best Soil</th> 
-         <th>Water Need</th>
-          <th>Ideal Temp</th>
-         </tr> <tr> 
-            <td>🌾 Rice</td>   <td>Clayey/Loam</td>    <td>High</td>   <td>22°C – 32°C</td> </tr> <tr> 
-            <td>🌾 Wheat</td>  <td>Loamy Soil</td>     <td>Medium</td> <td>15°C – 25°C</td> </tr> <tr> 
-            <td>☁️ Cotton</td> <td>Black Soil</td>     <td>Medium</td> <td>21°C – 30°C</td> </tr> </table> 
-            </main> 
-        </div> 
-    </div>
- </section>
- </body>
-  </html>
-  
- 
+                <article class="crop-card">
+                    <div class="crop-heading">
+                        <span class="crop-icon" aria-hidden="true">🎋</span>
+                        <div>
+                            <h3>Sugarcane</h3>
+                            <p class="season">Eksali (Monsoon) <span>·</span> 100–120 days</p>
+                        </div>
+                    </div>
+                    <div class="calendar-scroll">
+                        <div class="calendar-bar" aria-label="Sugarcane crop calendar">
+                            <div class="month rest">Jan</div>
+                            <div class="month rest">Feb</div>
+                            <div class="month sow">Mar</div>
+                            <div class="month sow">Apr</div>
+                            <div class="month sow">May</div>
+                            <div class="month rest">Jun</div>
+                            <div class="month rest">Jul</div>
+                            <div class="month rest">Aug</div>
+                            <div class="month rest">Sep</div>
+                            <div class="month rest">Oct</div>
+                            <div class="month rest">Nov</div>
+                            <div class="month rest">Dec</div>
+                        </div>
+                    </div>
+                    <p class="tip"><strong>Field note</strong> Prepare the field well before planting and keep young plants clear of standing water.</p>
+                </article>
+            </div>
+        </section>
 
+        <section class="practices-section">
+            <div class="page-width practices-layout">
+                <div class="practices-intro">
+                    <p class="eyebrow eyebrow-dark">Small habits, healthier fields</p>
+                    <h2>Good growing starts below the surface.</h2>
+                    <p>Simple, thoughtful choices can help protect your soil and make better use of every drop of water.</p>
+                </div>
+                <div class="practice-list">
+                    <article class="practice-item"><span class="practice-number">01</span>
+                        <div>
+                            <h3>Water at the roots</h3>
+                            <p>Drip irrigation can save up to 40% water by delivering it directly where plants need it.</p>
+                        </div>
+                    </article>
+                    <article class="practice-item"><span class="practice-number">02</span>
+                        <div>
+                            <h3>Know your soil</h3>
+                            <p>Check soil nutrients before sowing to avoid applying more fertilizer than your field needs.</p>
+                        </div>
+                    </article>
+                    <article class="practice-item"><span class="practice-number">03</span>
+                        <div>
+                            <h3>Rotate your crops</h3>
+                            <p>Alternate legumes and cereals to help keep soil naturally fertile season after season.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-  <!-- Footer -->
-  <footer>
-    <p>Smart Agriculture Guide </p>
-  </footer>
+        <section class="quick-info page-width" aria-labelledby="quick-info-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow eyebrow-dark">A quick reference</p>
+                    <h2 id="quick-info-title">Know your crops</h2>
+                </div>
+                <p>Use these general growing conditions as a starting point for your field plan.</p>
+            </div>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Crop</th>
+                            <th scope="col">Best soil</th>
+                            <th scope="col">Water need</th>
+                            <th scope="col">Ideal temperature</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">🌾 Rice</th>
+                            <td>Clayey / loam</td>
+                            <td><span class="water-level high">High</span></td>
+                            <td>22°C–32°C</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">🌾 Wheat</th>
+                            <td>Loamy soil</td>
+                            <td><span class="water-level medium">Medium</span></td>
+                            <td>15°C–25°C</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">☁️ Cotton</th>
+                            <td>Black soil</td>
+                            <td><span class="water-level medium">Medium</span></td>
+                            <td>21°C–30°C</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-note">Growing conditions vary by region. Check local guidance for recommendations suited to your area.</p>
+        </section>
+    </main>
 
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="home.html"><span class="brand-mark" aria-hidden="true">F</span><span>Farm<span class="brand-accent">Sync</span></span></a>
+        <p>GROWING A LITTLE SMARTER, SEASON BY  SEASON.</p>
+        <P>KNOW YOU ARE CROPS BASED ON SEASONS</P>
+    </footer>
 </body>
-</html>
+
