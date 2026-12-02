@@ -8,7 +8,7 @@ body {
     margin: 0px;
     padding: 0px;
     width: 100%;
-    min-height: 100vh;
+    min-height: 100%;
 }
 
 .list {
@@ -19,6 +19,8 @@ body {
     align-items: center;
     gap: 20px;
     padding-right: 10px;
+    font-size: bold;
+    
 }
 
 
@@ -38,7 +40,7 @@ body {
 
 .header {
     min-height: 80px;
-    background-color: #174D32;
+    background-color:#ffffff26 ;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -50,23 +52,29 @@ body {
     left: 0;
     right: 0;
     z-index: 1000;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    
+}
+.page{
+    text-decoration: none;
+    color: white;
 }
 
 .page:hover {
-    background-color: #78B943;
+    background-color: #5E7A3A;
     border-radius: 20px;
     padding: 7px;
     transition-duration: 0.5s;
 }
 
-.hero {
-    background-image: url("https://www.innovationnewsnetwork.com/wp-content/uploads/2020/07/3-%C2%A9-iStock-ipopba.jpg");
-    height: 400px;
+.banner-video {
     width: 100%;
-    background-size: cover;
-    background-position: center;
-    font-family: Monoton;
-    color: #0d1f0c;
+    height: 80%;
+    object-fit: cover;
+    
+    
 }
 
 .hero_text {
@@ -259,4 +267,58 @@ body {
     .learn {
         margin: 10px auto;
     }
+}
+footer {
+    background-color: #daf5ce;
+    padding-top: 20px;
+}
+
+.footer-card {
+    background-color: #2e7d32;
+    color: white;
+    padding: 30px;
+
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+.footer-about,
+.footer-services,
+.footer-contact {
+    padding: 10px;
+}
+
+.footer-card h2 {
+    color: white;
+    font-size: 23px;
+}
+
+.footer-card h3 {
+    color: white;
+    font-size: 20px;
+}
+
+.footer-card p {
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.copyright {
+    text-align: center;
+    background-color: #174D32;
+    color: white;
+    padding: 10px;
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .footer-card {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
 }
