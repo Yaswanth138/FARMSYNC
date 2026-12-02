@@ -2,6 +2,9 @@ footer {
     background-color: #e5ffd2;
     padding: 20px;
 }
+footer * {
+    box-sizing: border-box;
+}
 
 .footer-card {
     background-color: #2e7d32;
