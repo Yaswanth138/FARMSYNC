@@ -9,7 +9,7 @@ html {
 }
 
 body {
-  font-family: 'Times New Roman', "Roboto";
+  font-family: Arial, Helvetica, sans-serif;
   background: #E5FFDA;
   color: #26372D;
 }
@@ -27,6 +27,7 @@ ul {
   left: 0;
   width: 100%;
   z-index: 10;  
+  min-height: 60px;
 
   background: rgba(255, 255, 255, 0.15);
   -webkit-backdrop-filter: blur(12px);      
@@ -35,9 +36,8 @@ ul {
 }
 
 .nav {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 10px 20px;
+  width: 100%;
+  padding: 10px 24px;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -49,9 +49,15 @@ ul {
 }
 
 .brand-name {
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 25px;
   font-weight: bold;
-  color: #16aa5b;
+  color:#2B3A1F;
+}
+
+.banner-content h1,
+.page-section h2 {
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .nav-links {
@@ -61,21 +67,26 @@ ul {
 }
 
 .nav-links a {
-  color: #ffffff;
+  color:#F6F1E4;
   font-weight: bold;
 }
 
 .nav-links a:hover {
-  color: #78B943;
+  background-color: #5E7A3A;
+  border-radius: 20px;
+  padding:7px;
+  transition-duration: 0.5s;
 }
 
 .banner {
   position: relative;
   height: 100vh;              
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  align-items: stretch;
+  gap: 32px;
+  padding: 80px 40px 32px;
+  text-align: left;
   overflow: hidden;
   background: #174D32;
 }
@@ -101,32 +112,103 @@ ul {
 .banner-content {
   position: relative; 
   z-index: 2;
-  color: #ffffff;
-  padding: 0 20px;
+  color:#C9D6A3;
+  align-self: center;
+  width: 55%;
+  margin: 0;
+  padding: 0;
   max-width: 700px;
 }
 
 .banner-content h1 {
-  font-size: 50px;
+  font-size: 68px;
   margin-bottom: 16px;
 }
 
 .banner-content p {
-  font-size: 20px;
+  font-size: 28px;
   margin-bottom: 28px;
 }
 
 .banner-actions {
   display: flex;
   gap: 16px;
-  justify-content: center;
+  justify-content: flex-start;
 }
+
+.hero-side {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+}
+
+.side-card {
+  flex: 1;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  background: rgba(246, 241, 228, 0.16);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: #e9f8bc;
+}
+.side-card:hover {
+  transform: scale(1.05);
+  transition-duration: 0.5s;
+}
+
+.side-card h2 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.side-card p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .banner {
+    height: auto;
+    min-height: 100vh;
+    padding: 100px 24px 32px;
+  }
+
+  .banner-content {
+    width: 100%;
+  }
+
+  .banner-content h1 {
+    font-size: 48px;
+  }
+
+  .banner-content p {
+    font-size: 20px;
+  }
+
+  .hero-side {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-side {
+    flex-direction: column;
+  }
+}
+
 .custom-button {
-  background: #16aa5b;
+  background:#5E7A3A;
   color: #ffffff;
-  border: 2px solid #16aa5b;
+  border: 2px solid #5E7A3A;
   padding: 12px 32px;
-  border-radius: 8px;
+  border-radius: 999px;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   font-weight: bold;
   cursor: pointer;
@@ -134,8 +216,8 @@ ul {
 }
 
 .custom-button:hover {
-  background: #0f8446;
-  border-color: #0f8446;
+  background:#1A140D;
+  border-color: #1A140D;
   transform: scale(1.05);
 }
 
@@ -144,7 +226,8 @@ ul {
   color: #ffffff;
   border: 2px solid #ffffff;
   padding: 12px 32px;
-  border-radius: 8px;
+  border-radius: 999px;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   font-weight: bold;
   cursor: pointer;
@@ -165,4 +248,58 @@ ul {
 
 .page-section h2 {
   margin-bottom: 12px;
+}
+footer {
+    background-color: #daf5ce;
+    padding-top: 20px;
+}
+
+.footer-card {
+    background-color: #2e7d32;
+    color: white;
+    padding: 30px;
+
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+.footer-about,
+.footer-services,
+.footer-contact {
+    padding: 10px;
+}
+
+.footer-card h2 {
+    color: white;
+    font-size: 23px;
+}
+
+.footer-card h3 {
+    color: white;
+    font-size: 20px;
+}
+
+.footer-card p {
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.copyright {
+    text-align: center;
+    background-color: #174D32;
+    color: white;
+    padding: 10px;
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .footer-card {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
 }
