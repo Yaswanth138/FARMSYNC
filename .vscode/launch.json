@@ -7,9 +7,14 @@
         {
             "type": "chrome",
             "request": "launch",
+<<<<<<< HEAD
             "name": "FARMSYNC - About Us",
             "url": "http://localhost:8080/Aboutus.html",
             "webRoot": "${workspaceFolder}"
+=======
+            "name": "Open smarttech.html",
+            "file": "d:\\FARMSYNC\\FARMSYNC\\smarttech.html"
+>>>>>>> 4515a05e973643bf6d61cf14a052f8a308848357
         }
     ]
 }
