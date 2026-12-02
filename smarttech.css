@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 20px 8%;
+    background: linear-gradient(90deg, #174D32, #42c20caf);
+}
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    list-style: none;
+    margin-left: auto;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+ .header {
+    font-family: 'Roboto';
+    font-weight: 600;
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+ }
+.imgbg{
+       background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600&utm_source=chatgpt.com');
+       background-size: cover;
+       background-position: center;
+       height: 50vh;
+       width: 100%;
+       color: white;
+       display: flex;
+         justify-content: center;
+}
+.items{
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.img1{
+    width: 300px;
+    height: 250px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.card {
+        height: 370px;
+        width: 300px;
+        background-color: #ddfae0;
+        border-radius: 20px;
+        margin-left: 30px;
+        text-align: center;
+        color: #174D32;
+        padding: 0px;
+        box-shadow: 0px 0px 10px 2px #174D32;
+    }
+.card:hover {
+        transform: scale(1.05);
+        transition-duration: 0.3s;
+    }
+.btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #174D32;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+
+}
+.container{
+    text-align: center;
+    background-color: #daf5ce;
+    font-family: 'Roboto';
+
+}
