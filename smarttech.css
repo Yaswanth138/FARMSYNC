@@ -1,4 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
 .navbar {
     display: flex;
     align-items: center;
@@ -27,15 +35,85 @@
     margin-top: 20px;
     margin-bottom: 20px;
  }
-.imgbg{
-       background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600&utm_source=chatgpt.com');
-       background-size: cover;
-       background-position: center;
-       height: 50vh;
-       width: 100%;
-       color: white;
-       display: flex;
-         justify-content: center;
+.imgbg {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.40), rgba(0, 0, 0, 0.40)),
+        url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600');
+
+    background-size: cover;
+    background-position: center;
+    min-height: 75vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.content {
+    max-width: 950px;
+}
+
+.tagline {
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #baff8a;
+    margin-bottom: 18px;
+}
+
+.content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    line-height: 1.2;
+}
+
+.content h2 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 22px;
+}
+
+.intro-text {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 28px;
+    background-color: #55fb0e;
+    color: #173d22;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .content h1 {
+        font-size: 32px;
+    }
+
+    .content h2 {
+        font-size: 20px;
+    }
+
+    .intro-text {
+        font-size: 15px;
+    }
 }
 .items{
 
@@ -82,5 +160,117 @@
     text-align: center;
     background-color: #daf5ce;
     font-family: 'Roboto';
+}
+footer {
+    background-color: #daf5ce;
+    padding-top: 20px;
+}
 
+.footer-card {
+    background-color: #2e7d32;
+    color: white;
+    padding: 30px;
+
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+.footer-about,
+.footer-services,
+.footer-contact {
+    padding: 10px;
+}
+
+.footer-card h2 {
+    color: white;
+    font-size: 23px;
+}
+
+.footer-card h3 {
+    color: white;
+    font-size: 20px;
+}
+
+.footer-card p {
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.copyright {
+    text-align: center;
+    background-color: #174D32;
+    color: white;
+    padding: 10px;
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .footer-card {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+}
+.image {
+    height: 80px;
+    width: 80px;
+
+}
+.list {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-right: 10px;
+    font-size: bold;
+}
+.logo {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.header {
+    min-height: 60px;
+    margin-top:0px;
+    background-color:#ffffff26 ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding-right: 20px;
+    padding-left: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+.page{
+    text-decoration: none;
+    color: white;
+}
+
+.page:hover {
+    background-color: #5E7A3A;
+    border-radius: 20px;
+    padding: 7px;
+    transition-duration: 0.5s;
+}
+.technologies{
+    background-color: #daf5e0;
+    padding: 20px;
+    text-align: center;
+    color: #245c32;
 }
