@@ -1,5 +1,11 @@
+body {
+    margin: 0;
+    background-color: #daf5ce;
+    font-family: "Times New Roman", Times, serif;
+}
+
 footer {
-    background-color: #e5ffda;
+    background-color: #daf5ce;
     padding: 20px;
     box-sizing: border-box;
     width: 100%;
