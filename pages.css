@@ -1,5 +1,12 @@
+body {
+    margin: 0;
+    padding: 20px 0;
+    background-color: #daf5ce;
+    font-family: "Times New Roman", Times, serif;
+}
+
 .imgbg {
-    background-color: #daf5e0;
+    background-color: #ddfae0;
     height: auto;
     width: 80%;
     border-radius: 20px;
