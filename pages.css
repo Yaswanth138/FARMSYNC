@@ -12,6 +12,18 @@
     margin: 20px auto;
 }
 
+.weather-page .imgbg {
+    margin-top: 0;
+    padding-top: 8px;
+}
+
+.weather-page .imgbg > figure:first-child {
+    margin-top: 0;
+}
+
+.weather-page .imgbg > figure:first-child .img1 {
+    margin-top: 0;
+}
 .img1 {
     width: 500px;
     max-width: 100%;

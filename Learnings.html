@@ -1,27 +1,30 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Learning Page</title>
 
     <link rel="stylesheet" href="Learnings.css" />
+    <link rel="stylesheet" href="nav.css" />
 </head>
 <body>
-    <div class = "background">
-    <header class = "header">
-        <div class = "logo">
-        <img src = "logo.png" class = "image"/>
-        <h1>Farm<span style= "color:#16aa5b">Sync</span></h1>
-        </div>
-        <nav class = "nav">
-        <ul class = "list">
-            <li class = "page"><a href = "home.html" class = "page">Home</a></li>
-            <li class = "page"><a href = "learnings.html" class = "page">Learning</a></li>
-            <li class = "page"><a href = "index.html" class = "page">Crop Calender</a></li>
-            <li class = "page"><a href = "smarttech.html" class = "page">Smart Technologies</a></li>
-            <li class = "page"><a href = "Aboutus.html" class = "page">About us</a></li>
-        </ul>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="site-brand" href="home.html">
+                <img src="logo.png" alt="" class="site-logo" />
+                <span class="site-brand-name">Farm<span>Sync</span></span>
+            </a>
+            <ul class="site-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="Learnings.html">Learning</a></li>
+                <li><a href="index.html">Crop Calendar</a></li>
+                <li><a href="smarttech.html">Smart Technologies</a></li>
+                <li><a href="Aboutus.html">About Us</a></li>
+            </ul>
         </nav>
     </header>
+    <div class = "background">
     <section class="banner">
             <video class="banner-video" autoplay muted loop playsinline>
                 <source src="banner.mp4" type="video/mp4" />

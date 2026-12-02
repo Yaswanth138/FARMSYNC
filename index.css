@@ -109,7 +109,7 @@ a {
   width: min(1120px, calc(100% - 48px));
   margin: 0 auto;
   min-height: 330px;
-  padding: 145px 0 74px;
+  padding: 81px 0 74px;
   position: relative;
 }
 
@@ -612,7 +612,7 @@ footer {
 
   .hero {
     min-height: 390px;
-    padding: 145px 0 60px;
+    padding: 81px 0 60px;
   }
 
   .calendar-image-section {
@@ -678,7 +678,7 @@ footer {
   }
 
   .hero {
-    padding-top: 165px;
+    padding-top: 60px;
   }
 
   .list {

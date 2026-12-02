@@ -5,6 +5,14 @@ footer {
     width: 100%;
 }
 
+.footer-card a {
+    color: inherit;
+}
+
+.footer-card a:hover {
+    text-decoration: underline;
+}
+
 footer * {
     box-sizing: border-box;
 }
