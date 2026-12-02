@@ -205,6 +205,10 @@ footer {
     gap: 40px;
 }
 
+.footer-card a {
+    color: white;
+}
+
 .footer-about,
 .footer-services,
 .footer-contact {
