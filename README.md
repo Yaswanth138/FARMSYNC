@@ -1,63 +1,42 @@
 # FarmSync
 
-FarmSync is a simple static website about farming information and technology. It is built with HTML and CSS and has no build or installation step.
+FarmSync is our group’s small farming website. We brought crop guides and smart-farming topics together so visitors can start at Home and follow whichever subject interests them.
 
-## Open the website
+It is a static site for now: the pages are made with HTML and CSS, and there is no setup step before viewing them.
 
-Open `home.html` in a browser. You can also open the folder in VS Code and use a local preview extension.
+## Take a look around
 
-Keep the local assets in the project folder:
+Open `home.html` in a browser. The menu takes you to the main sections:
 
-- `logo.png` is used in the shared navigation.
-- `background.mp4` is used on the Home and Login pages.
-- `banner.mp4` is used on the Learning page.
+- **Learning** has short introductions to rice, wheat, maize, sugarcane, and tomato.
+- **Crop Calendar** gives a seasonal overview, a few crop-care notes, and growing conditions.
+- **Smart Technologies** is the starting point for the soil, irrigation, weather, drone, and robotics pages.
+- **About Us** has the project’s service and contact information.
 
-Some page images are loaded from external websites and need an internet connection.
+There are also two buttons on Home: **Login** opens a sample sign-in page, while **Search** takes you to the Crop Calendar.
 
-## Website flow
+## If you are opening the project in VS Code
 
-1. Start at **Home** for the FarmSync introduction and links.
-2. Choose **Learning** to view information about rice, wheat, maize, sugarcane, and tomatoes.
-3. Choose **Crop Calendar** to view seasonal planting guidance, crop care notes, and growing conditions.
-4. Choose **Smart Technologies** to see the available farming technologies. Each card opens a detail page:
-   - Soil monitoring
-   - Smart irrigation
-   - Weather monitoring
-   - Drone technology
-   - Robotics and automation
-5. Use **About Us** for service and contact information.
-6. **Login** opens a sample sign-in form. The **Search** button on Home opens the Crop Calendar.
+You can open `home.html` directly, or use Live Server to preview your edits. Keep `logo.png`, `background.mp4`, and `banner.mp4` beside the HTML files; the pages use them for the logo and banners. Some other images come from external websites, so they need an internet connection.
 
-The shared navigation on each page links back to the main sections of the site. Service links in the footers also connect related pages.
+## Pages and styles
 
-## Main files
+| Page | File | Styles |
+| --- | --- | --- |
+| Home | `home.html` | `styles.css` |
+| Login | `login.html` | `styles.css` |
+| Learning | `Learnings.html` | `Learnings.css` |
+| Crop Calendar | `index.html` | `index.css` |
+| Smart Technologies | `smarttech.html` | `smarttech.css` |
+| Soil monitoring | `soil-monitoring.html` | `pages.css` |
+| Smart irrigation | `irrigation.html` | `pages.css` |
+| Weather monitoring | `weather-monitoring.html` | `pages.css` |
+| Drone technology | `drone-technology.html` | `pages.css` |
+| Robotics and automation | `robotics-automation.html` | `pages.css` |
+| About Us | `Aboutus.html` | `Aboutus.css` |
 
-| File | Purpose |
-| --- | --- |
-| `home.html` | Main landing page |
-| `login.html` | Front-end sign-in form example |
-| `Learnings.html` | Crop learning page |
-| `index.html` | Seasonal crop calendar |
-| `smarttech.html` | Smart technology overview |
-| `soil-monitoring.html` | Soil monitoring information |
-| `irrigation.html` | Smart irrigation information |
-| `weather-monitoring.html` | Weather monitoring information |
-| `drone-technology.html` | Drone technology information |
-| `robotics-automation.html` | Robotics and automation information |
-| `Aboutus.html` | About, service, and contact information |
+`nav.css` contains the shared menu styles used across the pages.
 
-## Stylesheets
+## What is not connected yet
 
-- `nav.css` styles the shared site header and navigation.
-- `styles.css` styles the Home page and Login form.
-- `Learnings.css` styles the Learning page.
-- `index.css` styles the Crop Calendar.
-- `smarttech.css` styles the technology overview.
-- `pages.css` styles the technology detail pages.
-- `Aboutus.css` styles the About Us footer.
-
-## Current limits
-
-- Login is a visual example only. It does not check credentials or create accounts; that requires a secure backend.
-- Search currently opens the Crop Calendar. It does not search page content.
-- Page images hosted elsewhere may change or become unavailable.
+The Login page is only a visual example; it will not sign anyone in without an authentication service. Search is a shortcut to the calendar, not a search across the site. Images hosted elsewhere may change or stop loading.
