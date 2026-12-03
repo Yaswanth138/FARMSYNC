@@ -1,6 +1,7 @@
 # FarmSync
 https://farmsync-farm.netlify.app/
 
+
 FarmSync is our group’s small farming website. We brought crop guides and smart-farming topics together so visitors can start at Home and follow whichever subject interests them.
 
 It is a static site for now: the pages are made with HTML and CSS, and there is no setup step before viewing them.
