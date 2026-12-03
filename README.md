@@ -1,4 +1,5 @@
 # FarmSync
+https://farmsync-farm.netlify.app/
 
 FarmSync is our group’s small farming website. We brought crop guides and smart-farming topics together so visitors can start at Home and follow whichever subject interests them.
 
